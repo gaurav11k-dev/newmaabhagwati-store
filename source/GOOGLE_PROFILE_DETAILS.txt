@@ -1,0 +1,26 @@
+GOOGLE BUSINESS PROFILE: DETAILS TO COPY
+Set up at: https://www.google.com/business/  (owner's own Google account)
+
+Business name:     NewMaaBhagwati ReadyMade Store
+Main category:     Clothing store
+Extra categories:  Women's clothing store; Men's clothing store; Children's clothing store
+
+Location:          Yes, customers can visit
+Country:           Nepal
+Street address:    Main Road, Adarshnagar Chowk, near Hanuman Mandir
+City:              Birgunj
+Province:          Madhesh Province
+Map pin:           Drag the pin onto the shop's exact spot (stand outside the shop with a phone if unsure)
+
+Phone:             9717644200   (check the country code: +977 for Nepal or +91 for India)
+Website:           Add after the website has a public address (e.g. Netlify)
+Google listing:    https://www.google.com/search?q=New+Maa+Bhagwati+Store&stick=H4sIAAAAAAAA_-NgU1I1qDC2tDQ2NTU2NExNNEkzNUyxMqgwSkw0MTM3NTJINLMwMDJKXMQq5pdaruCbmKjglJGYXp5YkqkQXJJflAoAGZUH-0IAAAA&hl=en
+
+Hours:             Monday to Sunday, 10:00 AM to 8:00 PM
+
+Description (under 750 characters):
+NewMaaBhagwati ReadyMade Store has sold readymade clothes in Birgunj since 2003. We specialise in readymade suits and nighties, and stock clothes for men, women and kids, including everyday wear, festival and wedding outfits, and winter wear. Find us on Main Road at Adarshnagar Chowk, near Hanuman Mandir. Open every day from 10am to 8pm. We accept cash and online payment, and exchanges are flexible.
+
+Opening date:      2003
+Logo:              store-logo-original.png (in this folder)
+Photos to add:     shop front with the sign, inside the shop, racks of suits and nighties
